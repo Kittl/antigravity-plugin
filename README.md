@@ -30,7 +30,7 @@ Where your app supports it, results, project lists, and the image uploader appea
 
 - *"Use Kittl to create a poster for our jazz night on Friday"*
 - *"Use Kittl to put this logo on a black hoodie and a tote bag"*
-- *"Use Kittl to turn my sketch into a clean vector logo"*
+- *"Use Kittl to turn this logo into a clean vector"*
 
 ## Account and usage
 
