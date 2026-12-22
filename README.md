@@ -1,40 +1,40 @@
-# Kittl for Google Antigravity
+# Kittl plugin
 
-Create and edit Kittl projects, build presentations, render product mockups, manage Brand Kits, and generate on-brand images and videos—directly inside Google Antigravity.
+Create and edit Kittl projects, build presentations, render product mockups, manage Brand Kits, and generate images and videos, right from your chat.
 
-## Install & setup
+## Install
 
-Install from the **Antigravity Marketplace**, or via the Antigravity CLI:
+- **Google Antigravity:** find **Kittl** in the **Antigravity Marketplace**, or run `agy plugin install https://github.com/Kittl/mcp-plugin`.
+- **Grok Bot:** open **Connect apps**, find **Kittl**, and add it.
+- **Grok Build (formerly Cursor):** open **Customize**, find **Kittl**, and install it.
 
-```bash
-agy plugin install https://github.com/Kittl/antigravity-plugin
-```
+Then sign in with your Kittl account when prompted.
 
-1. Enable the **Kittl** plugin in **Plugins**.
-2. Authenticate with your Kittl account via OAuth when prompted (`https://mcp.kittl.com/mcp`).
+If Kittl isn't listed yet, add it yourself with this address: `https://mcp.kittl.com/mcp`
+
+- **Grok Bot desktop app:** at the bottom of **Connect apps**, choose **Add a custom connector**, name it Kittl, and choose **Remote HTTPS**.
+- **Grok Build:** add it as a [custom MCP server](https://cursor.com/docs/mcp).
 
 ## What you can do
 
-- **Create & edit projects (Beta)** — Start a blank project or search Kittl's editable template catalog and start a new project from a template. View artboards, preview and apply live edits (text, images, artboards, colors, and layout) using Kittl's font catalog and illustration library, and export artboards as PNG or JPG.
-- **Presentations** — Turn a project's artboards into a multi-slide Kittl presentation, reorder slides, and manage private or link sharing.
-- **Projects, folders & library** — Browse and organize your Kittl teams, project folders, projects, and upload/AI-creation libraries, inspect interactive project grids, and open designs directly in Kittl.
-- **Brand Kits** — Create Brand Kits from a website URL or manually, manage logos, graphics, and visual style, and reuse brand references when generating new media.
-- **AI media generation & workflows** — Browse curated Kittl AI workflow presets, remix images with styles from Kittl's style library, or generate images and videos directly.
-- **Image processing & mockups** — Upload images, remove backgrounds, upscale, vectorize, and place designs (including exported project artboards) onto Kittl product mockups.
-- **Inline interactive previews** — Browse project grids and library galleries, track live generation progress, preview media results, and upload images directly in chat.
+- **Projects (Beta):** start blank or from a template, edit text, images, colors, and layout, and export artboards as PNG or JPG.
+- **Presentations:** turn a project's artboards into slides, reorder them, and share by link or keep them private.
+- **Brand Kits:** create one from a website or manually, and use it to keep new images and videos on brand.
+- **AI images and videos:** generate from a prompt, apply a Kittl style, or run a ready-made AI workflow.
+- **Image tools and mockups:** upload images, remove backgrounds, upscale, vectorize, and place designs on product mockups.
+- **Library:** browse your teams, folders, projects, and images.
+
+Where your app supports it, results, project lists, and the image uploader appear as interactive previews in the chat.
 
 ## Try it out
 
-- *"Show my recent Kittl projects"*
-- *"Find Kittl templates for a product launch post so I can pick one and customize it"*
-- *"Upload a product photo to Kittl and remove its background"*
+- *"Use Kittl to create a poster for our jazz night on Friday"*
+- *"Use Kittl to put this logo on a black hoodie and a tote bag"*
+- *"Use Kittl to turn my sketch into a clean vector logo"*
 
-## Account & usage
+## Account and usage
 
-- Requires a Kittl account (OAuth 2.0 sign-in).
-- Browsing teams, projects, folders, templates, fonts, illustrations, library assets, Brand Kits, and standard background removal cost **0 tokens**.
-- AI image/video generation, AI workflows, and enhanced image processing may consume Kittl workspace tokens; premium templates, premium assets, and certain styles/models require a paid Kittl plan. There is no checkout inside the plugin.
-- Project export supports PNG and JPG (72 dpi, sized for screens and mockups); SVG, PDF, print settings, and video exports are available in the Kittl editor.
+Some features use tokens or need a paid plan. See [Kittl pricing](https://www.kittl.com/pricing).
 
 ## Links
 
@@ -42,3 +42,7 @@ agy plugin install https://github.com/Kittl/antigravity-plugin
 - Support: https://www.kittl.com/contact
 - Privacy Policy: https://www.kittl.com/privacy-2026
 - Terms of Service: https://www.kittl.com/terms
+
+## License
+
+[MIT](LICENSE), for the files in this repository. Use of Kittl is subject to the [Terms of Service](https://www.kittl.com/terms).
