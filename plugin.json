@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "kittl",
+  "displayName": "Kittl",
+  "version": "0.1.0",
+  "description": "Create and edit Kittl projects and presentations, start from templates, manage Brand Kits, render mockups, and generate AI images and videos.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Kittl",
+    "url": "https://www.kittl.com"
+  },
+  "homepage": "https://www.kittl.com/mcp",
+  "repository": "https://github.com/Kittl/antigravity-plugin",
+  "keywords": [
+    "design",
+    "kittl",
+    "graphic-design",
+    "project-editing",
+    "templates",
+    "presentations",
+    "image-generation",
+    "video",
+    "mockups",
+    "brand-kit",
+    "ai-workflows"
+  ],
+  "suggestedPrompts": [
+    "Show my recent Kittl projects",
+    "Find Kittl templates for a product launch post so I can pick one and customize it",
+    "Upload a product photo to Kittl and remove its background"
+  ]
+}
