@@ -10,7 +10,8 @@
     "url": "https://www.kittl.com"
   },
   "homepage": "https://www.kittl.com/mcp",
-  "repository": "https://github.com/Kittl/antigravity-plugin",
+  "repository": "https://github.com/Kittl/mcp-plugin",
+  "license": "MIT",
   "keywords": [
     "design",
     "kittl",
